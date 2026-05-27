@@ -1,10 +1,8 @@
-# Val loss = -2.9712
-
 SEED = 1
 
-PATH_TO_TRAIN_DATA_DIR = "data/regression_use/train"
-PATH_TO_VALIDATION_DATA_DIR = "data/regression_use/validation"
-PATH_TO_TEST_DATA_DIR = "data/regression_use/test"
+PATH_TO_TRAIN_DATA_DIR = "data/regression/train"
+PATH_TO_VALIDATION_DATA_DIR = "data/regression/validation"
+PATH_TO_TEST_DATA_DIR = "data/regression/test"
 
 PATH_TO_SAVE_MODEL_DIR = "models_to_test/ensemble/models"
 

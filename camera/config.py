@@ -15,7 +15,7 @@ DEFAULT_CROP_Y = (0, 320)  # Default cropping range for the y-axis (vertical)
 EXCLUDE_MEASURING_X = (100, 470)  # Cropping range for the x-axis to exclude measuring lines
 EXCLUDE_MEASURING_Y = (40, 290)  # Cropping range for the y-axis to exclude measuring lines
 
-CALIBRATION_IMAGE_PATH = "camera/checkerboard.png"                         # Path to the calibration image file
+CALIBRATION_IMAGE_PATH = "camera/checkerboard.png"                         # Path to the calibration image file if using "image" as mode
 CALIBRATION_REAL_WORLD_PATH = "camera/lines.png"
 CALIBRATION_MAPPING_FILEPATH = "camera/calibration_map.json"  # Path to save/load the pixel-to-real-world mapping
 CALIBRATION_T_MATRIX_FILEPATH = "data/regression/calibration/camera_translation_matrix.npy"     # Path to save/load the camera translation matrix
